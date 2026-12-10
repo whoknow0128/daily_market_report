@@ -4,6 +4,7 @@
 
 - 🌐 **GitHub Pages 戰情總目錄**：https://whoknow0128.github.io/daily_market_report/
 - 📊 **互動式 HTML 報告位置**：[`integtated_analysis/html/index.html`](./integtated_analysis/html/index.html)
+- 🌡️ **美台股趨勢與貪婪恐懼儀表板**：[`sentiment/index.html`](./sentiment/index.html)
 - 📝 **Markdown 原始報告位置**：[`integtated_analysis/md/`](./integtated_analysis/md/)
 
 ---
