@@ -25,7 +25,7 @@
         </p>
       </div>
       <div class="text-xs text-slate-400 bg-slate-900/90 px-3 py-2 rounded-lg border border-slate-800">
-        <div>更新時間：2026-12-11 15:40:08</div>
+        <div>更新時間：2026-12-11 20:30:09</div>
         <div>美股資料日：2026-12-10 ｜ 台股資料日：2026-12-11</div>
       </div>
     </header>
@@ -79,14 +79,14 @@
           <div class="bg-slate-900/80 p-4 rounded-lg border border-slate-800">
             <div class="flex justify-between text-xs text-slate-400">
               <span>貪婪恐懼分數 (Sentiment)</span>
-              <span class="font-mono text-white font-semibold">35.7 / 100</span>
+              <span class="font-mono text-white font-semibold">42.0 / 100</span>
             </div>
-            <div class="text-base font-bold mt-1 text-sky-400">
+            <div class="text-base font-bold mt-1 text-slate-200">
               恐懼避險 (Fear)
             </div>
             <div class="w-full bg-slate-800 h-2 rounded-full mt-3 overflow-hidden">
               <div class="h-2 rounded-full bg-gradient-to-r from-sky-500 via-emerald-400 to-rose-500"
-                   style="width: 35.7%"></div>
+                   style="width: 42.0%"></div>
             </div>
           </div>
         </div>
@@ -221,14 +221,14 @@
                 <div class="font-semibold text-slate-100 text-sm">VIX 恐慌指數 &amp; 期限結構</div>
               </div>
               <div class="text-right">
-                <div class="font-mono text-sm font-bold text-white">26.23 (VIX/VIX3M: 1.01)</div>
-                <div class="font-mono text-xs text-slate-400">+5.50</div>
+                <div class="font-mono text-sm font-bold text-white">25.15 (VIX/VIX3M: 0.97)</div>
+                <div class="font-mono text-xs text-slate-400">-1.08</div>
               </div>
             </div>
             <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
               
               <span class="text-xs px-2.5 py-0.5 rounded-full border bg-sky-500/15 text-sky-300 border-sky-500/30">
-                期限結構逆價差 (1.01)，短線恐慌搶避險
+                VIX 高於 25，市場處於恐懼區間
               </span>
               <span class="text-xs text-slate-500">VIX3M: 25.83</span>
             </div>
@@ -394,7 +394,7 @@
   </div>
 
   <script>
-    const usHistory = [{"index_close": 7258.07, "metrics": {"breadth_rsp_spy": 0.3012, "breadth_rsp_spy_ma20": 0.2973, "cnn_fg_change": -0.6, "cnn_fg_rating": "fear", "cnn_fg_score": 28.2, "date": "2026-12-09", "hy_oas": 3.6, "hy_oas_change": -0.03, "market": "US", "sp500_change_pct": 0.01, "sp500_close": 7258.07, "sp500_ma200": 7372.76, "sp500_ma50": 7533.78, "sp500_vs_ma200_pct": -1.56, "t10y2y": 0.14, "t10y2y_change": -0.04, "vix": 22.03, "vix3m": 22.08, "vix_change": 1.3, "vix_term_ratio": 0.998}, "report_date": "2026-12-09", "sentiment_label": "\u4e2d\u6027\u5747\u8861 (Neutral)", "sentiment_score": 47.4, "trend_label": "\u504f\u591a\u9707\u76ea (Mild Bull)", "trend_score": 56.7}, {"index_close": 7046.57, "metrics": {"breadth_rsp_spy": 0.3017, "breadth_rsp_spy_ma20": 0.2977, "cnn_fg_change": -0.0, "cnn_fg_rating": "extreme fear", "cnn_fg_score": 24.1, "date": "2026-12-10", "hy_oas": 3.65, "hy_oas_change": 0.05, "market": "US", "sp500_change_pct": -2.91, "sp500_close": 7046.57, "sp500_ma200": 7373.26, "sp500_ma50": 7521.68, "sp500_vs_ma200_pct": -4.43, "t10y2y": 0.15, "t10y2y_change": 0.01, "vix": 26.23, "vix3m": 25.83, "vix_change": 5.5, "vix_term_ratio": 1.015}, "report_date": "2026-12-10", "sentiment_label": "\u6050\u61fc\u907f\u96aa (Fear)", "sentiment_score": 35.7, "trend_label": "\u504f\u591a\u9707\u76ea (Mild Bull)", "trend_score": 54.0}];
+    const usHistory = [{"index_close": 7258.07, "metrics": {"breadth_rsp_spy": 0.3012, "breadth_rsp_spy_ma20": 0.2973, "cnn_fg_change": -0.6, "cnn_fg_rating": "fear", "cnn_fg_score": 28.2, "date": "2026-12-09", "hy_oas": 3.6, "hy_oas_change": -0.03, "market": "US", "sp500_change_pct": 0.01, "sp500_close": 7258.07, "sp500_ma200": 7372.76, "sp500_ma50": 7533.78, "sp500_vs_ma200_pct": -1.56, "t10y2y": 0.14, "t10y2y_change": -0.04, "vix": 22.03, "vix3m": 22.08, "vix_change": 1.3, "vix_term_ratio": 0.998}, "report_date": "2026-12-09", "sentiment_label": "\u4e2d\u6027\u5747\u8861 (Neutral)", "sentiment_score": 47.4, "trend_label": "\u504f\u591a\u9707\u76ea (Mild Bull)", "trend_score": 56.7}, {"index_close": 7046.57, "metrics": {"breadth_rsp_spy": 0.3017, "breadth_rsp_spy_ma20": 0.2977, "cnn_fg_change": -0.0, "cnn_fg_rating": "extreme fear", "cnn_fg_score": 24.1, "date": "2026-12-10", "hy_oas": 3.65, "hy_oas_change": 0.05, "market": "US", "sp500_change_pct": -2.91, "sp500_close": 7046.57, "sp500_ma200": 7373.26, "sp500_ma50": 7521.68, "sp500_vs_ma200_pct": -4.43, "t10y2y": 0.15, "t10y2y_change": 0.01, "vix": 25.15, "vix3m": 25.83, "vix_change": -1.08, "vix_term_ratio": 0.974}, "report_date": "2026-12-10", "sentiment_label": "\u6050\u61fc\u907f\u96aa (Fear)", "sentiment_score": 42.0, "trend_label": "\u504f\u591a\u9707\u76ea (Mild Bull)", "trend_score": 54.0}];
     const twHistory = [{"index_close": 38633.29, "metrics": {"date": "2026-12-09", "foreign_tx_net_oi": -100001, "inst_mtx_net_oi": 3700, "margin_balance_b": 4334.03, "margin_change_b": 42.03, "market": "TW", "mtx_total_oi": 33147, "pc_ratio": 54.83, "pc_ratio_change": 2.22, "retail_mtx_net_oi": -3700, "retail_mtx_ratio": -11.16, "twii_change_pct": -0.88, "twii_close": 38633.29, "twii_ma20": 39977.92, "twii_ma200": 42030.19, "twii_ma60": 44305.37, "twii_vs_ma200_pct": -8.08}, "report_date": "2026-12-09", "sentiment_label": "\u4e2d\u6027\u5747\u8861 (Neutral)", "sentiment_score": 49.4, "trend_label": "\u660e\u78ba\u7a7a\u982d (Bearish)", "trend_score": 11.1}, {"index_close": 38880.12, "metrics": {"date": "2026-12-10", "foreign_tx_net_oi": -97463, "inst_mtx_net_oi": 5620, "margin_balance_b": 4334.03, "margin_change_b": 42.03, "market": "TW", "mtx_total_oi": 35691, "pc_ratio": 52.61, "pc_ratio_change": 2.04, "retail_mtx_net_oi": -5620, "retail_mtx_ratio": -15.75, "twii_change_pct": 0.64, "twii_close": 38880.12, "twii_ma20": 39767.33, "twii_ma200": 42062.57, "twii_ma60": 44171.03, "twii_vs_ma200_pct": -7.57}, "report_date": "2026-12-10", "sentiment_label": "\u4e2d\u6027\u5747\u8861 (Neutral)", "sentiment_score": 47.2, "trend_label": "\u660e\u78ba\u7a7a\u982d (Bearish)", "trend_score": 11.7}, {"index_close": 36814.39, "metrics": {"date": "2026-12-11", "foreign_tx_net_oi": -100001, "inst_mtx_net_oi": 3700, "margin_balance_b": 4334.03, "margin_change_b": 42.03, "market": "TW", "mtx_total_oi": 33147, "pc_ratio": 54.83, "pc_ratio_change": 2.22, "retail_mtx_net_oi": -3700, "retail_mtx_ratio": -11.16, "twii_change_pct": -5.31, "twii_close": 36814.39, "twii_ma20": 39424.29, "twii_ma200": 42081.28, "twii_ma60": 44014.85, "twii_vs_ma200_pct": -12.52}, "report_date": "2026-12-11", "sentiment_label": "\u4e2d\u6027\u5747\u8861 (Neutral)", "sentiment_score": 49.4, "trend_label": "\u660e\u78ba\u7a7a\u982d (Bearish)", "trend_score": 6.2}];
 
     function renderHistoryChart(canvasId, historyData) {
